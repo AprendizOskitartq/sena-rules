@@ -1,4 +1,4 @@
-# SENA Rules --- Build & Play (React)
+# SENA Rules --- (React)
 
 Mini SPA construida en React para practicar componentización, props,
 estado, eventos y composición usando normas básicas del Reglamento del
